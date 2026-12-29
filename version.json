@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.2.0",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Welcome Splash, offline fonts (Fredoka/Nunito/Inter/Vazirmatn), Stealth/Glass/Editorial themes, and smart popup search."
+  "notes": "Two-row minimal dock (Google Docs, Sheets, Gmail, Meet) and compact Google Calendar (.ics) strip below search."
 }
