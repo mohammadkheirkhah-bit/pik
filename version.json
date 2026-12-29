@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
+  "version": "3.3.0",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Two-row minimal dock (Google Docs, Sheets, Gmail, Meet) and compact Google Calendar (.ics) strip below search."
+  "notes": "Role-based onboarding (8 marketer/creator/designer presets) with smart Row 2 dock, countdown label, and drawer defaults."
 }
