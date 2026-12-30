@@ -4,7 +4,7 @@
 // Throttled to at most once every 24 hours on background checks.
 // ==========================================================================
 
-export const CURRENT_VERSION = '3.6.0';
+export const CURRENT_VERSION = '3.6.1';
 export const VERSION_JSON_URL = 'https://raw.githubusercontent.com/mohammadkheirkhah-bit/pik/main/version.json';
 export const RELEASES_FALLBACK_URL = 'https://github.com/mohammadkheirkhah-bit/pik/releases/latest';
 export const UPDATE_CACHE_KEY = 'pik_update_cache_v1';
