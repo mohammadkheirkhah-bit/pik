@@ -1,5 +1,5 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Two-step Role & Modules onboarding (9 roles + customizable dashboard modules), Pinned Links drawer tab, and optional Chrome deadline notifications."
+  "notes": "Upgraded Edit layout UX, compact horizontal 7-category Industry Briefing feed (OFF by default, 18 direct XML feeds), 3-slide onboarding feature highlights, and automatic 60-minute update indicator with Settings dot badge."
 }
