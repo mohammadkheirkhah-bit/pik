@@ -1,28 +1,28 @@
 // pik PWA v3.6.0 — Offline-First Service Worker
 // Caches app shell & bundled .woff2 fonts for instant offline launch on Android & iOS.
-const CACHE_NAME = 'pik-pwa-v3.6.0';
+const CACHE_NAME = 'pik-pwa-v3.6.1';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/styles.css',
-  './js/app.js',
-  './js/roles.js',
-  './js/storage.js',
-  './js/jalali.js',
-  './js/sheets.js',
-  './js/calendar-sync.js',
-  './js/updater.js',
-  './fonts/fredoka-latin.woff2',
-  './fonts/inter-latin.woff2',
-  './fonts/nunito-latin.woff2',
-  './fonts/vazirmatn-arabic.woff2',
-  './fonts/vazirmatn-latin.woff2',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png',
-  './icons/icon.svg'
+  './styles.css',
+  './app.js',
+  './roles.js',
+  './storage.js',
+  './jalali.js',
+  './sheets.js',
+  './calendar-sync.js',
+  './updater.js',
+  './fredoka-latin.woff2',
+  './inter-latin.woff2',
+  './nunito-latin.woff2',
+  './vazirmatn-arabic.woff2',
+  './vazirmatn-latin.woff2',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './apple-touch-icon.png',
+  './icon.svg'
 ];
 
 self.addEventListener('install', (event) => {
