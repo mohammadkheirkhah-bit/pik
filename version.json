@@ -1,5 +1,9 @@
 {
-  "version": "3.6.1",
-  "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Mobile App (PWA) QR code inside Settings (fixed ISO viewBox & quiet zone), collapsible Iran & Afghanistan Key Dates strip under the clock, and complete Persian (FA) translation & RTL polish."
+  "version": "3.7.0",
+  "released": "2026-12-30",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1KgNvInQ2MFxUwnpWnWo3mrBClPrJddPZ",
+  "download_url": "https://drive.google.com/uc?export=download&id=1KgNvInQ2MFxUwnpWnWo3mrBClPrJddPZ",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.7.0",
+  "notes": "Notion & premium Glass themes, curated minimal wallpaper switcher (10 free photos + custom upload, dim & blur controls), task due-date year-typing fix, clearer Google Calendar .ics guide, and lighter UI typography.",
+  "summary": "Notion & premium Glass themes, curated minimal wallpaper switcher (10 free photos + custom upload, dim & blur controls), task due-date year-typing fix, clearer Google Calendar .ics guide, and lighter UI typography."
 }
