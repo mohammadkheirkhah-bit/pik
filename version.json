@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
+  "version": "3.4.0",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Role-based onboarding (8 marketer/creator/designer presets) with smart Row 2 dock, countdown label, and drawer defaults."
+  "notes": "English-only welcome splash, Daily Focus 30/60/90m countdown bar, fixed colored Task Tag Manager + due dates, Video Editor role, and smarter Google Calendar .ics setup."
 }
