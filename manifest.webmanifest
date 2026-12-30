@@ -1,0 +1,31 @@
+{
+  "name": "pik \u2014 Calm tabs. Sharp marketing.",
+  "short_name": "pik",
+  "description": "Calm, bilingual, mobile-first workspace for marketers \u2014 Daily Focus, 3 calendars, countdowns, tasks, 7-category Industry Briefing, and Workspace dock.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
