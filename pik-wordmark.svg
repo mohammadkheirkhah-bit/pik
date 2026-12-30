@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 132" fill="none">
+  <!-- 'p': seamless circle bowl + descending stem -->
+  <circle cx="60" cy="65" r="29" stroke="#18181B" stroke-width="23"/>
+  <path d="M31 65 V110" stroke="#18181B" stroke-width="23" stroke-linecap="round"/>
+  <!-- 'i' dot: warm terracotta-amber peeking playfully higher -->
+  <circle cx="118.5" cy="18" r="13" fill="#D97736"/>
+  <!-- 'i' stem -->
+  <path d="M118.5 53 V92" stroke="#18181B" stroke-width="23" stroke-linecap="round"/>
+  <!-- 'k' stem + rounded diagonal arms -->
+  <path d="M153 27 V92" stroke="#18181B" stroke-width="23" stroke-linecap="round"/>
+  <path d="M189 49 L158 71 L191 92" stroke="#18181B" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
