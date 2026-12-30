@@ -1,5 +1,5 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "Upgraded Edit layout UX, compact horizontal 7-category Industry Briefing feed (OFF by default, 18 direct XML feeds), 3-slide onboarding feature highlights, and automatic 60-minute update indicator with Settings dot badge."
+  "notes": "Mobile App (PWA) QR code inside Settings (fixed ISO viewBox & quiet zone), collapsible Iran & Afghanistan Key Dates strip under the clock, and complete Persian (FA) translation & RTL polish."
 }
