@@ -1,6 +1,6 @@
-// pik PWA v3.6.0 — Offline-First Service Worker
+// pik PWA v3.6.1 — Offline-First Service Worker (flat gh-pages root paths)
 // Caches app shell & bundled .woff2 fonts for instant offline launch on Android & iOS.
-const CACHE_NAME = 'pik-pwa-v3.6.1';
+const CACHE_NAME = 'pik-pwa-v3.6.2';
 const APP_SHELL = [
   './',
   './index.html',
