@@ -16,7 +16,7 @@
 </head>
 <body>
   <!-- v3.0 First-Run Welcome Splash Overlay -->
-  <div id="welcomeSplash" class="welcome-splash hidden" role="dialog" aria-modal="true" aria-label="Welcome to pik">
+  <div id="welcomeSplash" dir="ltr" class="welcome-splash hidden" role="dialog" aria-modal="true" aria-label="Welcome to pik">
     <div class="welcome-lockup">
       <div class="welcome-logo-stage" aria-hidden="true">
         <svg class="welcome-pik-svg" viewBox="0 0 212 132" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -184,6 +184,14 @@
 
           <!-- Independently toggleable 3-calendar row -->
           <div id="dualDateRow" class="dual-date"></div>
+        <div id="keyDatesWrap" class="key-dates-wrap">
+            <button id="keyDatesToggle" class="key-dates-toggle" type="button" aria-expanded="false" aria-controls="keyDatesPanel">
+              <span id="keyDatesDot" class="key-dates-dot hidden" aria-hidden="true"></span>
+              <span id="keyDatesLabel">Key dates</span>
+              <span id="keyDatesChev" class="key-dates-chev" aria-hidden="true">▾</span>
+            </button>
+            <div id="keyDatesPanel" class="key-dates-panel hidden" role="region" aria-label="Important dates"></div>
+          </div>
 
           <span id="greetingText" class="greeting-text">Good morning.</span>
           <div id="dailyFocusWrap" class="daily-focus-card" data-layout-id="dailyFocus" role="region" aria-label="Daily focus timer">
@@ -631,9 +639,9 @@
       <div id="gcalSettingsGroup" class="setting-group">
         <span id="lblGcalTitle" class="section-eyebrow">Google Calendar (iCal Sync)</span>
         <ol id="gcalMicroGuide" class="gcal-micro-guide">
-          <li>Open Settings &rarr; select your calendar on the left.</li>
-          <li>Scroll down to <strong>Integrate calendar</strong>.</li>
-          <li>Copy <strong>Secret address in iCal format</strong> (contains <code>/private-</code> &amp; ends in <code>basic.ics</code>, NOT Public address).</li>
+          <li id="gcalGuideLine1">Open Settings &rarr; select your calendar on the left.</li>
+          <li id="gcalGuideLine2">Scroll down to <strong>Integrate calendar</strong>.</li>
+          <li id="gcalGuideLine3">Copy <strong>Secret address in iCal format</strong> (contains <code>/private-</code> &amp; ends in <code>basic.ics</code>, NOT Public address).</li>
         </ol>
         <div class="btn-row" style="margin-bottom:8px;">
           <a id="gcalOpenSettingsLink" class="btn gcal-open-settings-btn" href="https://calendar.google.com/calendar/u/0/r/settings" target="_blank" rel="noopener noreferrer">Open Calendar Settings &#8599;</a>
@@ -671,7 +679,7 @@
       <div class="setting-group">
         <div style="display:flex; align-items:center; justify-content:space-between;">
           <span id="lblUpdates" class="section-eyebrow">Updates</span>
-          <span id="currentVersionLabel" class="font-hint" style="margin:0;">v3.6.0</span>
+          <span id="currentVersionLabel" class="font-hint" style="margin:0;">v3.6.1</span>
         </div>
         <p id="updateStatusText" class="font-hint">Checks GitHub quietly once every hour.</p>
         <div class="btn-row">
