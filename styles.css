@@ -3,7 +3,7 @@
    ========================================================================== */
 @font-face {
   font-family: "Fredoka";
-  src: url("../fonts/fredoka-latin.woff2") format("woff2");
+  src: url("./fredoka-latin.woff2") format("woff2");
   font-weight: 300 700;
   font-style: normal;
   font-display: swap;
@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Nunito";
-  src: url("../fonts/nunito-latin.woff2") format("woff2");
+  src: url("./nunito-latin.woff2") format("woff2");
   font-weight: 200 1000;
   font-style: normal;
   font-display: swap;
@@ -19,7 +19,7 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("../fonts/inter-latin.woff2") format("woff2");
+  src: url("./inter-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -27,7 +27,7 @@
 
 @font-face {
   font-family: "Vazirmatn";
-  src: url("../fonts/vazirmatn-arabic.woff2") format("woff2");
+  src: url("./vazirmatn-arabic.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -36,7 +36,7 @@
 
 @font-face {
   font-family: "Vazirmatn";
-  src: url("../fonts/vazirmatn-latin.woff2") format("woff2");
+  src: url("./vazirmatn-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
