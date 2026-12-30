@@ -3443,7 +3443,7 @@ function dispatchPikNotification(title, message) {
   if (typeof chrome !== 'undefined' && chrome.notifications && chrome.notifications.create) {
     chrome.notifications.create(`pik_${Date.now()}`, {
       type: 'basic',
-      iconUrl: 'icons/icon128.png',
+      iconUrl: 'icon128.png',
       title,
       message,
       priority: 1
