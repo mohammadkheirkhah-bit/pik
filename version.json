@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "downloadUrl": "https://github.com/mohammadkheirkhah-bit/pik/releases/latest",
-  "notes": "English-only welcome splash, Daily Focus 30/60/90m countdown bar, fixed colored Task Tag Manager + due dates, Video Editor role, and smarter Google Calendar .ics setup."
+  "notes": "Two-step Role & Modules onboarding (9 roles + customizable dashboard modules), Pinned Links drawer tab, and optional Chrome deadline notifications."
 }
