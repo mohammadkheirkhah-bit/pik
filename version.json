@@ -1,9 +1,9 @@
 {
-  "version": "3.7.0",
-  "released": "2026-12-30",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1KgNvInQ2MFxUwnpWnWo3mrBClPrJddPZ",
-  "download_url": "https://drive.google.com/uc?export=download&id=1KgNvInQ2MFxUwnpWnWo3mrBClPrJddPZ",
-  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.7.0",
-  "notes": "Notion & premium Glass themes, curated minimal wallpaper switcher (10 free photos + custom upload, dim & blur controls), task due-date year-typing fix, clearer Google Calendar .ics guide, and lighter UI typography.",
-  "summary": "Notion & premium Glass themes, curated minimal wallpaper switcher (10 free photos + custom upload, dim & blur controls), task due-date year-typing fix, clearer Google Calendar .ics guide, and lighter UI typography."
+  "version": "3.8.8",
+  "released": "2026-12-31",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1fJNBnbKhByoJIKW9G2_fXWIl4GU2-LyG",
+  "download_url": "https://drive.google.com/uc?export=download&id=1fJNBnbKhByoJIKW9G2_fXWIl4GU2-LyG",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.8",
+  "notes": "Clean Search (Google & YouTube only), Top Industry Blogs (OFF by default), aligned Daily Focus progress bar, 5-link horizontal Quick Links carousel, task-first Today's Tasks with ClickUp-style immutable tag IDs, clean empty fresh install, accurate Google tool SVGs, Test notification fix, and Key dates pulsing dot.",
+  "summary": "Clean Search (Google & YouTube only), Top Industry Blogs (OFF by default), aligned Daily Focus progress bar, 5-link horizontal Quick Links carousel, task-first Today's Tasks with ClickUp-style immutable tag IDs, clean empty fresh install, accurate Google tool SVGs, Test notification fix, and Key dates pulsing dot."
 }
