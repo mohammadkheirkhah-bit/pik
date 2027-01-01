@@ -3,8 +3,8 @@
   "released": "2027-01-01",
   "release_date": "2027-01-01",
   "releaseDate": "2027-01-01",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1_HO7bzMETTQ0vtbl5znYgSrj6miWZvID",
-  "download_url": "https://drive.google.com/uc?export=download&id=1_HO7bzMETTQ0vtbl5znYgSrj6miWZvID",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1T26EBObKwxs5lS8cISdhGyMAIaPGt_-A",
+  "download_url": "https://drive.google.com/uc?export=download&id=1T26EBObKwxs5lS8cISdhGyMAIaPGt_-A",
   "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.12",
   "notes": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions).",
   "summary": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions)."
