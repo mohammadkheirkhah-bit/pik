@@ -1,6 +1,6 @@
 import { ROLE_PRESETS, ONBOARDING_MODULES, getRolePreset, getRoleLabel } from './roles.js';
 import { SAMPLE_GCAL_EVENTS, loadGcalCache, fetchGcalEvents, validateGcalUrl } from './calendar-sync.js';
-import { CURRENT_VERSION, loadUpdateCache, isUpdateAvailable, checkForUpdates, dismissUpdateVersion } from './updater.js';
+import { CURRENT_VERSION, loadUpdateCache, hasNewerVersion, isUpdateAvailable, checkForUpdates, dismissUpdateVersion } from './updater.js';
 import { MAX_LINKED_SHEETS, parseGoogleSheetUrl, fetchSheetRows } from './sheets.js';
 import {
   formatAllDates,
@@ -2481,7 +2481,7 @@ function renderAll() {
   renderEngines();
   renderTasks();
   renderDock();
-  el('scratchpadArea').value = state.scratchpad || '';
+  if (el('scratchpadArea')) el('scratchpadArea').value = state.scratchpad || '';
   updateScratchpadStats();
   renderUtmOutput();
   renderPresets();
@@ -2524,7 +2524,7 @@ async function init() {
   }, 1000);
 }
 
-init();
+// Deferred to unified bootstrapPik() at end of module (v3.8.9 TDZ hotfix)
 
 /* ==========================================================================
    Linked Google Sheets Module (v2.5 — 1 to 3 sheets, live CSV + Demo)
@@ -3700,11 +3700,7 @@ window.__pikDebug = {
   getState: () => state
 };
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', bindRolePickerEvents);
-} else {
-  bindRolePickerEvents();
-}
+// bindRolePickerEvents() moved to bootstrapPik() at end of module (v3.8.9)
 
 
 /* ==========================================================================
@@ -4256,11 +4252,7 @@ if (typeof window !== 'undefined' && window.__pikDebug) {
   window.__pikDebug.renderTagManagerList = renderTagManagerList;
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initV34);
-} else {
-  initV34();
-}
+// initV34() moved to bootstrapPik() at end of module (v3.8.9)
 
 
 /* ==========================================================================
@@ -4570,11 +4562,7 @@ function initV35() {
   }
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initV35);
-} else {
-  initV35();
-}
+// initV35() moved to bootstrapPik() at end of module (v3.8.9)
 
 
 /* ==========================================================================
@@ -5278,11 +5266,7 @@ function initV36() {
   }
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initV36);
-} else {
-  initV36();
-}
+// initV36() moved to bootstrapPik() at end of module (v3.8.9)
 
 
 /* ==========================================================================
@@ -5337,11 +5321,7 @@ function initMobilePwaQr() {
   }
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initMobilePwaQr);
-} else {
-  initMobilePwaQr();
-}
+// initMobilePwaQr() moved to bootstrapPik() at end of module (v3.8.9)
 
 
 /* ==========================================================================
@@ -5550,13 +5530,7 @@ function refreshAllLocalizedUi() {
   }
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => { initKeyDatesStrip(); initWallpaperControls(); initV380(); refreshAllLocalizedUi(); });
-} else {
-  initKeyDatesStrip();
-  initWallpaperControls(); initV380();
-  refreshAllLocalizedUi();
-}
+// initKeyDatesStrip/initWallpaperControls/initV380/refreshAllLocalizedUi moved to bootstrapPik() at end of module (v3.8.9)
 
 /* ==========================================================================
    pik v3.7.0 — Curated Minimal Wallpaper Switcher + Dim/Blur + Upload
@@ -6285,8 +6259,39 @@ function initPwaFeatures() {
   });
 }
 
+// initPwaFeatures() moved to bootstrapPik() at end of module (v3.8.9)
+
+/* ==========================================================================
+   pik v3.8.9 — Unified End-of-Module Bootstrap (Eliminates All TDZ Crashes)
+   ========================================================================== */
+function safeCall(name, fn) {
+  try {
+    if (typeof fn === 'function') return fn();
+  } catch (err) {
+    console.error(`[pik init:${name}]`, err);
+  }
+}
+
+async function bootstrapPik() {
+  try {
+    await init();
+  } catch (err) {
+    console.error('[pik init:core]', err);
+  }
+  safeCall('bindRolePickerEvents', bindRolePickerEvents);
+  safeCall('initV34', initV34);
+  safeCall('initV35', initV35);
+  safeCall('initV36', initV36);
+  safeCall('initMobilePwaQr', initMobilePwaQr);
+  safeCall('initKeyDatesStrip', initKeyDatesStrip);
+  safeCall('initWallpaperControls', initWallpaperControls);
+  safeCall('initV380', initV380);
+  safeCall('refreshAllLocalizedUi', refreshAllLocalizedUi);
+  safeCall('initPwaFeatures', initPwaFeatures);
+}
+
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initPwaFeatures);
+  document.addEventListener('DOMContentLoaded', () => { bootstrapPik(); });
 } else {
-  initPwaFeatures();
+  bootstrapPik();
 }

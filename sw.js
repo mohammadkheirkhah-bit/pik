@@ -1,6 +1,6 @@
-// pik PWA v3.8.8 — Offline-First Service Worker (flat gh-pages root paths)
+// pik PWA v3.8.9 — Offline-First Service Worker (flat gh-pages root paths)
 // Caches app shell & bundled .woff2 fonts for instant offline launch on Android & iOS.
-const CACHE_NAME = 'pik-pwa-v3.8.8';
+const CACHE_NAME = 'pik-pwa-v3.8.9';
 const APP_SHELL = [
   './',
   './index.html',
