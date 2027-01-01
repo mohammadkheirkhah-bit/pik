@@ -1,9 +1,11 @@
 {
-  "version": "3.8.11",
+  "version": "3.8.12",
   "released": "2027-01-01",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1Iq21WzZXgap0M9IzDDi1bNt6FnAFWSZl",
-  "download_url": "https://drive.google.com/uc?export=download&id=1Iq21WzZXgap0M9IzDDi1bNt6FnAFWSZl",
-  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.11",
-  "notes": "Multi-layer task due-date notifications (MV3 background worker + alarms + terracotta in-app alert banner + Mark done/Snooze 1h + optional chime + live permission diagnostics), plus rebuilt Key dates with exact bidirectional Solar Hijri↔Gregorian converter, IR/AF/Global filters, and accurate upcoming countdowns (New Year's Day, Deygan, Jashn-e Sadeh, 22 Bahman, Valentine's Day, Sepandarmazgan, Chaharshanbe Suri, Black Friday, and Cyber Monday).",
-  "summary": "Multi-layer task due-date notifications (MV3 background worker + alarms + terracotta in-app alert banner + Mark done/Snooze 1h + optional chime + live permission diagnostics), plus rebuilt Key dates with exact bidirectional Solar Hijri↔Gregorian converter, IR/AF/Global filters, and accurate upcoming countdowns (New Year's Day, Deygan, Jashn-e Sadeh, 22 Bahman, Valentine's Day, Sepandarmazgan, Chaharshanbe Suri, Black Friday, and Cyber Monday)."
+  "release_date": "2027-01-01",
+  "releaseDate": "2027-01-01",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1_HO7bzMETTQ0vtbl5znYgSrj6miWZvID",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_HO7bzMETTQ0vtbl5znYgSrj6miWZvID",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.12",
+  "notes": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions).",
+  "summary": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions)."
 }
