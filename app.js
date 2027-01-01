@@ -4433,7 +4433,7 @@ function dispatchPikNotification(title, message, onResult) {
   };
   if (typeof chrome !== 'undefined' && chrome.notifications && chrome.notifications.create) {
     const iconUrl = (chrome.runtime && chrome.runtime.getURL)
-      ? chrome.runtime.getURL('./icon128.png')
+      ? chrome.runtime.getURL('icon128.png')
       : './icon128.png';
     try {
       chrome.notifications.create(`pik_${Date.now()}`, {

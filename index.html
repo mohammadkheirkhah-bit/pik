@@ -10,9 +10,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="pik" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div id="wallpaperLayer" class="wallpaper-layer" aria-hidden="true">
@@ -118,6 +118,10 @@
           </a>
           <button id="updatePillDismiss" class="update-pill-dismiss" type="button" aria-label="Dismiss update">×</button>
         </div>
+        <button id="pwaInstallBtn" class="pwa-install-pill hidden" type="button" title="Install pik on your phone" aria-label="Install app">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span id="pwaInstallBtnLabel">Install</span>
+        </button>
         <div class="layout-top-controls">
           <button id="resetLayoutInlineBtn" class="layout-reset-link hidden" type="button" title="Reset layout to default">Reset</button>
           <button id="editLayoutBtn" class="edit-layout-pill" type="button" aria-pressed="false" title="Reorder, resize, or hide dashboard modules">
@@ -140,11 +144,7 @@
           </svg>
         </button>
 
-        <button id="pwaInstallBtn" class="pwa-install-pill hidden" type="button" title="Install pik on your phone" aria-label="Install app">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span id="pwaInstallBtnLabel">Install</span>
-        </button>
-          <button id="openSettingsBtn" class="icon-btn has-update-host" type="button" aria-label="Settings" title="Settings">
+        <button id="openSettingsBtn" class="icon-btn has-update-host" type="button" aria-label="Settings" title="Settings">
           <span id="settingsUpdateDot" class="settings-update-dot hidden" aria-hidden="true"></span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="3"/>
@@ -729,7 +729,7 @@
         <h3 id="lblMobilePwaTitle" class="section-eyebrow">Mobile App (PWA)</h3>
         <div class="mobile-pwa-card">
           <div class="mobile-pwa-qr-frame" title="Scan to open pik on your phone">
-            <img src="pik-pwa-qr.svg" alt="QR code for pik Mobile App (PWA)" class="mobile-pwa-qr-img" width="128" height="128" />
+            <img src="./pik-pwa-qr.svg" alt="QR code for pik Mobile App (PWA)" class="mobile-pwa-qr-img" width="128" height="128" />
           </div>
           <div class="mobile-pwa-info">
             <p id="lblMobilePwaDesc" class="mobile-pwa-desc">Scan with your phone camera to use <strong>pik</strong> on Android or iOS — offline-ready with cached fonts.</p>
@@ -936,8 +936,7 @@
     </div>
   </div>
 
-  <script type="module" src="app.js"></script>
-
+  <script type="module" src="./app.js"></script>
 
   <!-- PWA Install Guide Modal (iOS Safari / manual fallback) -->
   <div id="pwaInstallModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pwaInstallModalTitle">

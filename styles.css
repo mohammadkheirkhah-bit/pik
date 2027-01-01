@@ -6562,7 +6562,7 @@ html[data-theme="light"] .daily-focus-card .df-progress-track {
 }
 
 /* ==========================================================================
-   pik PWA v3.6.0 — Mobile-First Safe-Area & Touch Ergonomics
+   pik PWA v3.8.8 — Mobile-First Safe-Area & Touch Ergonomics
    ========================================================================== */
 html, body {
   max-width: 100%;
@@ -6805,7 +6805,7 @@ body {
 
 
 /* ==========================================================================
-   pik PWA v3.6.0 — Mobile UX Polish (Settings Visibility, Row 2 Dock Scroll,
+   pik PWA v3.8.8 — Mobile UX Polish (Settings Visibility, Row 2 Dock Scroll,
    Unified Native Touch Horizontal Scrollers)
    ========================================================================== */
 
@@ -7000,8 +7000,3 @@ body {
   #themeToggleBtn {
     flex: 0 0 32px !important;
     width: 32px !important;
-    min-width: 32px !important;
-    height: 32px !important;
-    min-height: 32px !important;
-  }
-}
