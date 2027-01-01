@@ -1,9 +1,9 @@
 {
-  "version": "3.8.9",
+  "version": "3.8.11",
   "released": "2027-01-01",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1b-aXc91bDUdYzSajTJI5y4s7W917Vt4I",
-  "download_url": "https://drive.google.com/uc?export=download&id=1b-aXc91bDUdYzSajTJI5y4s7W917Vt4I",
-  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.9",
-  "notes": "Critical hotfix: fixed fatal startup ReferenceError (TDZ) in app.js, consolidated init into bootstrapPik() with safeCall guards, added missing hasNewerVersion import and null-safe scratchpadArea guard. Includes all v3.8.8 features.",
-  "summary": "Critical hotfix: fixed fatal startup ReferenceError (TDZ) in app.js, consolidated init into bootstrapPik() with safeCall guards, added missing hasNewerVersion import and null-safe scratchpadArea guard. Includes all v3.8.8 features."
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1Iq21WzZXgap0M9IzDDi1bNt6FnAFWSZl",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Iq21WzZXgap0M9IzDDi1bNt6FnAFWSZl",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.11",
+  "notes": "Multi-layer task due-date notifications (MV3 background worker + alarms + terracotta in-app alert banner + Mark done/Snooze 1h + optional chime + live permission diagnostics), plus rebuilt Key dates with exact bidirectional Solar Hijri↔Gregorian converter, IR/AF/Global filters, and accurate upcoming countdowns (New Year's Day, Deygan, Jashn-e Sadeh, 22 Bahman, Valentine's Day, Sepandarmazgan, Chaharshanbe Suri, Black Friday, and Cyber Monday).",
+  "summary": "Multi-layer task due-date notifications (MV3 background worker + alarms + terracotta in-app alert banner + Mark done/Snooze 1h + optional chime + live permission diagnostics), plus rebuilt Key dates with exact bidirectional Solar Hijri↔Gregorian converter, IR/AF/Global filters, and accurate upcoming countdowns (New Year's Day, Deygan, Jashn-e Sadeh, 22 Bahman, Valentine's Day, Sepandarmazgan, Chaharshanbe Suri, Black Friday, and Cyber Monday)."
 }
