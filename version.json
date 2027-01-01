@@ -1,11 +1,11 @@
 {
-  "version": "3.8.12",
+  "version": "3.9.0",
   "released": "2027-01-01",
   "release_date": "2027-01-01",
   "releaseDate": "2027-01-01",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1T26EBObKwxs5lS8cISdhGyMAIaPGt_-A",
-  "download_url": "https://drive.google.com/uc?export=download&id=1T26EBObKwxs5lS8cISdhGyMAIaPGt_-A",
-  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.12",
-  "notes": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions).",
-  "summary": "17 live-verified flagship RSS sources (Marketing, SEO, CRO/UX, Social, AI), strict 30-day freshness filter with zero outdated fallbacks, automated 6-hour/daily background refresh (pik_feed_refresh), isolated cache key (pik_headlines_cache_v1), and Chrome Web Store MV3 readiness (manifest.json at ZIP root, trimmed host_permissions)."
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1IBea-aEokk6c30CEV-gjYS9XL9rA9xac",
+  "download_url": "https://drive.google.com/uc?export=download&id=1IBea-aEokk6c30CEV-gjYS9XL9rA9xac",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.9.0",
+  "notes": "New Gemini tab in Workspace Tools (Scratchpad | UTM Builder | Gemini) with BYOK local API key (optional_host_permissions only), 4 marketer quick actions (Scratchpad → Tasks, UTM Suggest, Sharpen Copy, 3 Angles), zero-key Open in Gemini fallback, plus all v3.8.12 features preserved.",
+  "summary": "New Gemini tab in Workspace Tools (Scratchpad | UTM Builder | Gemini) with BYOK local API key (optional_host_permissions only), 4 marketer quick actions (Scratchpad → Tasks, UTM Suggest, Sharpen Copy, 3 Angles), zero-key Open in Gemini fallback, plus all v3.8.12 features preserved."
 }
