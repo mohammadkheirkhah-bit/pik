@@ -1,9 +1,9 @@
 {
-  "version": "3.8.8",
-  "released": "2026-12-31",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1fJNBnbKhByoJIKW9G2_fXWIl4GU2-LyG",
-  "download_url": "https://drive.google.com/uc?export=download&id=1fJNBnbKhByoJIKW9G2_fXWIl4GU2-LyG",
-  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.8",
-  "notes": "Clean Search (Google & YouTube only), Top Industry Blogs (OFF by default), aligned Daily Focus progress bar, 5-link horizontal Quick Links carousel, task-first Today's Tasks with ClickUp-style immutable tag IDs, clean empty fresh install, accurate Google tool SVGs, Test notification fix, and Key dates pulsing dot.",
-  "summary": "Clean Search (Google & YouTube only), Top Industry Blogs (OFF by default), aligned Daily Focus progress bar, 5-link horizontal Quick Links carousel, task-first Today's Tasks with ClickUp-style immutable tag IDs, clean empty fresh install, accurate Google tool SVGs, Test notification fix, and Key dates pulsing dot."
+  "version": "3.8.9",
+  "released": "2027-01-01",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1b-aXc91bDUdYzSajTJI5y4s7W917Vt4I",
+  "download_url": "https://drive.google.com/uc?export=download&id=1b-aXc91bDUdYzSajTJI5y4s7W917Vt4I",
+  "release_url": "https://github.com/mohammadkheirkhah-bit/pik/releases/tag/v3.8.9",
+  "notes": "Critical hotfix: fixed fatal startup ReferenceError (TDZ) in app.js, consolidated init into bootstrapPik() with safeCall guards, added missing hasNewerVersion import and null-safe scratchpadArea guard. Includes all v3.8.8 features.",
+  "summary": "Critical hotfix: fixed fatal startup ReferenceError (TDZ) in app.js, consolidated init into bootstrapPik() with safeCall guards, added missing hasNewerVersion import and null-safe scratchpadArea guard. Includes all v3.8.8 features."
 }
